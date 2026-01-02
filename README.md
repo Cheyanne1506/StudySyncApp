@@ -1,1 +1,2 @@
-# StudySyncApp
+# studySync-app
+
